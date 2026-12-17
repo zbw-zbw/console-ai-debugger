@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body{width:280px;margin:0;padding:14px;background:#0D1117;color:#C9D1D9;
+      font:12px/1.6 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;}
+    h1{font-size:13px;margin:0 0 10px;color:#C9D1D9;font-weight:600;}
+    h1 .ps1{color:#3FB950;margin-right:4px;}
+    .row{display:flex;justify-content:space-between;margin:6px 0;color:#8B949E;}
+    .num{font-weight:700;color:#3FB950;}
+    #updated{color:#C9D1D9;}
+    .tip{margin-top:10px;padding-top:10px;border-top:1px solid #21262D;color:#8B949E;font-size:11px;line-height:1.7;}
+  </style>
+</head>
+<body>
+  <h1><span class="ps1">❯</span>console-ai-debugger</h1>
+  <div class="row"><span>recent captures</span><span class="num" id="count">-</span></div>
+  <div class="row"><span>last updated</span><span id="updated">-</span></div>
+  <div class="tip">
+    悬浮徽章只在页面捕获到 console.error / warn 时出现在右下角；
+    点击展开面板，一键生成 AI 提问或直连 OpenAI 兼容接口诊断。
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
